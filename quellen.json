@@ -1,0 +1,39 @@
+{
+ "_hinweis": "Je Thema eine Google-News-Suche. Boersenmeldungen werden aussortiert.",
+ "max_alter_tage": 7,
+ "ausgaben": [
+  {
+   "datei": "news.json",
+   "hl": "it",
+   "gl": "IT",
+   "ceid": "IT:it",
+   "themen": [
+    {
+     "thema": "Italia",
+     "suche": "(robot OR \"guida autonoma\" OR \"data center\" OR umanoide) Italia"
+    },
+    {
+     "thema": "Robot",
+     "suche": "\"robot umanoide\" OR \"robot umanoidi\" OR \"cane robot\" OR \"physical AI\""
+    },
+    {
+     "thema": "Guida autonoma",
+     "suche": "robotaxi OR \"guida autonoma\""
+    },
+    {
+     "thema": "Data center",
+     "suche": "\"data center\" megawatt OR \"data center\" intelligenza artificiale"
+    },
+    {
+     "thema": "Commercio",
+     "suche": "Nvidia Cina export OR \"chip AI\" Cina"
+    },
+    {
+     "thema": "Cura e casa",
+     "suche": "robot RSA anziani OR \"robot domestico\" OR \"robot aspirapolvere\""
+    }
+   ]
+  }
+ ],
+ "max_pro_tag": 5
+}
