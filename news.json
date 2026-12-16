@@ -1,6 +1,13 @@
 {
- "aktualisiert": "2026-12-16T16:34:39.316245+00:00",
+ "aktualisiert": "2026-12-16T16:46:57.564141+00:00",
  "meldungen": [
+  {
+   "titel": "Patch management e AI: come ridurre la finestra di esposizione",
+   "quelle": "ZeroUno",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3FUeU9NUUdORHdtWVNHRGJpZDFrRXNxTGlFNzFsRS1fRUltSXl5aDFjNklYU2p1S2wwOFNWR29fWlc5eEg5cGVJb0VpMklfMEVwT054Y3AzUEc3aW9GM01MdjVnVlFNVC1uSnJLWFVoS1VxZ040bGdoY3JXRERFZ2hHN3ZpVkotaHZ5SGVXSS01OWhNSnB2NnBxOG5MYXEwWng3R0dB?oc=5",
+   "datum": "2026-12-16T16:34:45+00:00",
+   "thema": "Data center"
+  },
   {
    "titel": "Vaultica e Windtre quintuplicano la capacità nei data center milanesi",
    "quelle": "Requadro",
@@ -14,6 +21,13 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTZZR1pXbGNmY3MxSnZQQkVrVC1JUEZtam5RSXJnbnQyRFNjem15Q1g4WXlkYnFzYWN5cUxfTm5FcVJJOVZfcDdCMmRMbDVkc0t4ZHlxRWU0eHNiby1QNlMzY1RaWlZiTGt4aXVGNlkyc3hCZG1RZ2trSnNSLTNLc0VXMGlpRkd5REs2SlJCMHcyTHJtWHFYVGJBcVoyVlhzd1g4bTlobmZ2anFSVlZtNGFsa0xocHJKNUN6dnBiMjZqdFRWOWtSTk9n?oc=5",
    "datum": "2026-12-16T15:05:14+00:00",
    "thema": "Guida autonoma"
+  },
+  {
+   "titel": "La Cina annuncia l'accordo con Trump sui chip. Non ci sono progressi su dazi e terre rare (di M.S. Betti)",
+   "quelle": "HuffPost Italia",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVS1OWnpGTWJybkJVTVVyZTIxVWpFSXBHWG0wRERfbERyMUhaeG5ZTHhYUW9hNVJmWEU4NkNrY2tXNFViSE1GVGlyQ2FHelZrek9LZU1lRklJRlFFZW5UejBxQjdmM281LXcxcVZySC1uM0h0QTl4U3hEQUM2TU8zX2g4ZkU4NFdMZkgydHVla1NvOVNmSV9CRw?oc=5",
+   "datum": "2026-12-16T14:33:00+00:00",
+   "thema": "Commercio"
   },
   {
    "titel": "DATA CENTER LEGATI ALL’IA E INVESTIMENTI NELLE ENERGIE RINNOVABILI: ECCO QUANTI PREMI ASSICURATIVI POTREBBERO GENERARE",
@@ -58,11 +72,11 @@
    "thema": "Italia"
   },
   {
-   "titel": "ABB Infinitus: 110 milioni in Italia per i data center AI",
-   "quelle": "ZeroUno",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0oybUpmcUtsSmlEVHNrMzdITUk0UmFvenY5TmozenZLbHB6bVZBUHJmY3o4TmlhZnUwOFRCQ05SWVFmZGNPdHdCRzZEaEFWb1h2N2RuV0pBRTJnVlp2a1B2NkpyeVVTTGUxMVdmSjNnSjhUQTVXODBDb0JKVGI4UThyU0M0Si1zRE5WcS1sM3p4QlZGWTZ1Ry1LNA?oc=5",
-   "datum": "2026-12-16T09:55:27+00:00",
-   "thema": "Data center"
+   "titel": "Tesla, azione di classe in Italia per la guida autonoma mai arrivata su Hardware 3: Codici chiede rimborsi e risarcimento al Tribunale di Milano",
+   "quelle": "Cavalierenews",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNaENrZnh1UW84aEx6bDVQdktHeF9sd052T1hCM3VYU1dBTlFVREhZT1dwaFE2aTlROHkyT2g5Yml6SllMVmZGNUxpLTVZdWtkMU9rRUFPNGl3LTVDRk1ENFVDTVZEZlZLWms1Y3JFRWllUHlNQnFIRnZ0cF9CdVJpY3FHRHpSTFZIcW5DbVN5TVAtVmdub3NEOFhBeVVFU0NyXzNrV1lzX3k5d0U3dW5LZ3ByMU1PRGZPOUlCT09RNDE2MEljV245cHU5VHQ2aW5hdmcxSjlSQ2NqQloxLUNPUHZEdFBZTUtwSEhBTVc2dlhuTk51Z1NRT3YwLWs?oc=5",
+   "datum": "2026-12-16T11:48:45+00:00",
+   "thema": "Italia"
   },
   {
    "titel": "L’esercito cinese chiede chip Nvidia vietati dagli Usa per la base dei droni: 79 richieste in 3 anni",
@@ -77,7 +91,8 @@
    "quelle": "Rumors.it",
    "link": "https://rumors.it/2026/12/16/bianca-censori-robot-ultima-provocazione/",
    "datum": "2026-12-16T07:30:00+00:00",
-   "thema": "Robot"
+   "thema": "Robot",
+   "text": "Bianca Censori ha presentato a New York un robot alto tre metri, che riproduce le sue sembianze e parla con la sua voce. L'opera BIO POP 02 è il secondo capitolo di un progetto artistico. Per fare domande alla scultura bisogna inginocchiarsi e parlare con un microfono. Il tema è il culto delle celebrità e l'oggettificazione del corpo femminile."
   },
   {
    "titel": "Agrusti (Confindustria), dobbiamo avere cautele non paure su IA in fabbrica",
@@ -85,7 +100,7 @@
    "link": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/16/agrusti-confindustria-dobbiamo-avere-cautele-non-paure-su-ia-in-fabbrica_384e6480-45b2-469e-b184-3bdedda97315.html",
    "datum": "2026-12-16T07:28:00+00:00",
    "thema": "Robot",
-   "text": "Al sesto Lef Operations Summit di San Vito al Tagliamento, dedicato alla Physical AI, Michelangelo Agrusti, presidente di Lef e Confindustria Alto Adriatico, ha invitato a mantenere prudenza senza timori verso l'intelligenza artificiale in fabbrica. Claudio Cisilino, direttore generale operativo di Fincantieri, ha indicato la carenza di manodopera come sfida urgente, mentre i cantieri usano già robot collaborativi."
+   "text": "Michelangelo Agrusti, presidente di Lef e Confindustria Alto Adriatico, al sesto Lef Operations Summit sulla Physical AI, invita a prudenza più che a timore. Fincantieri usa già robot collaborativi con sistemi di visione in alcune fasi di produzione, mentre trovare saldatori è sempre più difficile. Il direttore operativo Claudio Cisilino spiega che il problema si affronta passo dopo passo."
   },
   {
    "titel": "OpenPilot in versione finale: la guida assistita diventa open source",
@@ -193,7 +208,7 @@
    "link": "https://www.repubblica.it/economia/native/2026/12/16/news/data_center_e_industria_le_nuove_sfide_delle_costruzioni_in_italia-425798019/",
    "datum": "2026-12-16T04:00:00+00:00",
    "thema": "Italia",
-   "text": "Secondo una mappatura del Politecnico di Milano, l'area metropolitana milanese ospita 33 dei 49 data center attivi in Lombardia, e le sue strutture rappresentano il 68% della potenza nominale italiana. Il general contractor Gse Italia, parte del gruppo Goldbeck, ha scelto Carlo Mastrogiacomo come responsabile delle attività sui data center. Carlo Sormani guiderà invece il dipartimento industria."
+   "text": "La crescita del cloud e dell'intelligenza artificiale aumenta la domanda di data center, mentre le imprese manifatturiere investono in stabilimenti automatizzati. Secondo il Politecnico di Milano, l'area milanese ospita 33 dei 49 data center attivi in Lombardia e il 68% della potenza nominale italiana. Gse Italia ha nominato Carlo Mastrogiacomo responsabile dei data center e Carlo Sormani responsabile dell'industria."
   },
   {
    "titel": "Home Page [www.firstonline.info]",
@@ -304,7 +319,7 @@
    "link": "https://www.repubblica.it/motori/2026/12/16/news/guida_assistita_tesla_via_libera_in_tutta_la_ue_sia_in_citta_che_sulle_strade_extraurbane-425800670/",
    "datum": "2026-12-15T19:10:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Gli Stati membri Ue hanno approvato in tutta l'Unione il sistema Tesla Assisted Driving, già noto come Tesla FSD (Supervised), tramite una deroga alle norme di omologazione. L'European transport safety council critica la scarsa trasparenza, perché l'autorità olandese Rdw non ha reso pubblici criteri e dati dei test. Il gruppo chiede un registro pubblico degli incidenti."
+   "text": "Gli Stati membri hanno votato a favore dell'introduzione nell'Ue del Tesla Assisted Driving, noto come Tesla FSD (Supervised). Il via libera consentirebbe di non tenere le mani sul volante su strade urbane ed extraurbane. La decisione è stata presa in deroga alle norme di omologazione. L'Etsc critica la scarsa trasparenza e chiede un registro pubblico degli incidenti."
   },
   {
    "titel": "La Cina annuncia l'accordo con Trump sui chip. Non ci sono progressi su dazi e terre rare",
@@ -314,11 +329,25 @@
    "thema": "Commercio"
   },
   {
+   "titel": "Licenze software, come cambiano i prezzi con gli agenti AI",
+   "quelle": "ZeroUno",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUG44VGlKeFJhSGV4dTRfZkNJNTFNRkhuSjEwaDdCQ20tUmk5a0ZsdmwxRnhFakNWSUZyZ3IyRjdPeUhzZDV6NFY5UG9wSGFIX25xZlRPa3luSWg5cW0zQXhnbk11NkJFQTF1T3U5X3VfdHQ1SzRQOGNJNG1EX1lYRjdfVl9YeGFWQXdKT3B4dkthRmx4RFFHM3EyZU5hN1NT?oc=5",
+   "datum": "2026-12-15T18:32:47+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Reuters: Nvidia interrompe inaspettatamente le consegne di alcune linee di chip per l'intelligenza artificiale in Cina.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVlSTmVZMS15WU5XYzZvV21SY2ZrdkUxdDdFaEh1YmFSVkVsU0ZaSi16X09nUGVQTV9WZU1ucUVBeTdQNnZTQXpYSi1RYmYzT3FnWXk4S21aVGs4X3B3QUJHT3RBcUVtWEdLUGNFa2VnZjVvRW5BN05JV0Exak5idDRMWklhd2ZPTEVzN1FFVUZYUjZBSFE2bU53?oc=5",
    "datum": "2026-12-15T17:15:57+00:00",
    "thema": "Commercio"
+  },
+  {
+   "titel": "Intelligenza artificiale e consumi elettrici, crescono i timori sui data center: i dati I-Com",
+   "quelle": "Segugio.it",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdXZ1LTN4dHh1RHhJYTFfT0JEUU44Wm5RR2E4RVVaVS1SSmNJUDhWbGNrRzRXM2xBWnNYaW1VSEJIcHRYYjlUNU9GUjZfWW0tLXJzU2V3TVpvVG0tZElRNGs3SFIwX2NNZHVHU2RTblY5a3ZxS2lmSWxtcWFfcDZtS0ZyVDF1RVUzNGRjNmVnVDkwTkZUTFNfWGJQeDFJbGZtRDNhdENUTm40TF9IMlUwX2lVbkhEeE54SzFNYVRVTlVmRTFxSkdEVnZwZ0czNlk4Snk0b2FMV0MtczZ0LWc?oc=5",
+   "datum": "2026-12-15T16:01:00+00:00",
+   "thema": "Data center"
   },
   {
    "titel": "Il miglior robot aspirapolvere per la tua casa: confronto tra marche per diversi ambienti",
@@ -353,13 +382,6 @@
    "quelle": "Motor1.com Italia",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nSHlZQ2d3X3BKN1N0empqckptT1NZSi1fbnJJQW00TFhJUFNNMW1nMm1VLVkyY3pyYWFGSmNZRkVXRjlZQjU0WW5JaEVPWC1CNm5DQkcwaE92ZC12bzhzdy1uWmJyYmsxZ1F0V3g1cEx2QQ?oc=5",
    "datum": "2026-12-15T14:40:06+00:00",
-   "thema": "Italia"
-  },
-  {
-   "titel": "Abb investe in Italia: 110 milioni di dollari per data center ed elettrificazione industriale",
-   "quelle": "Milano Finanza",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYTZpY1dhREhpR1p5WXNqSndPaVctbDVUajRLVGxkZV9Ya1hReHhUZnNDcWZBeWJ6Rm1fNnFPVE1tTUlUQ0lGMEhFdWJiZlZMUzVTNHpkXzN3SWNTWV9yc0pLSVh4aXo0c0Q4MnQ4bzdyNTNfR3dkWEFjVEttZVp2cjV4RFh2eS1XTWN6U0ZZRURnWTRaSUdpbjMzVXhyM2N4LTFIa3BkRVFWd09iT2FPUG1uUjZDTFI1VmYtTm1RVjRsZ2Y0Mlo3THprd3h6VG0zeUVDakZNZGlXYm1BR0E?oc=5",
-   "datum": "2026-12-15T14:20:00+00:00",
    "thema": "Italia"
   },
   {
@@ -482,6 +504,13 @@
    "thema": "Commercio"
   },
   {
+   "titel": "Il data center di Banca d'Italia si prepara per l'euro digitale",
+   "quelle": "Punto Informatico",
+   "link": "https://www.msn.com/it-it/notizie/other/il-data-center-di-banca-ditalia-si-prepara-per-leuro-digitale/ar-AA2jAOHl",
+   "datum": "2026-12-15T01:50:35+00:00",
+   "thema": "Italia"
+  },
+  {
    "titel": "Kyon, il robot quadrupede italiano che porta medicinali nelle zone a rischio",
    "quelle": "Libero",
    "link": "https://www.libero.it/tecnologia/kyon-robot-quadrupede-italiano-iit-emergenze-129818",
@@ -518,6 +547,13 @@
    "thema": "Guida autonoma"
   },
   {
+   "titel": "Lucente (Regione Lombardia): \"Sperimentazione guida autonoma proietta verso futuro\"",
+   "quelle": "Le Cronache",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX2N5MmFpS2w2ZkQxbnZvLTQwSEtXYmhTTjltbWs3OXNNWUlSM1QxS3M4VlpHUUR4aGdfYUdRTmdsNVZGRnBTaGFoUHM4eW9BYU9RVUctd0F0b1A4aVlYSmZBb0NOSnNpR2NaSkxJazRPeEg5TWxZeUtGN1kwT0NJWFhLMG1yRTUzT3NZRWVWRDdyVWhabFdmcWVVbmpOczRKWm00N2JMWjFfZw?oc=5",
+   "datum": "2026-12-14T19:22:39+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
    "titel": "Milano, Fnm sperimenta una navetta elettrica a guida autonoma",
    "quelle": "ItalyPost",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQndQRDVEMHU4amNIY1lFaG9UeXV0RDNITmJqalFnSHk1UWJ1bVVpelhvVm9saDdhQ2tWa2lkbTY2Qno3SThldHdHQXhxbnliR1dYUEhFTmF0Ml9LVWpGUTRVUEpxUlV5VFY0a1g3M21FT3RPT3RvajVzTmtOdnhGUThkT3FiazRzUjZpczQ5SllIQzhlc19oajMyVm9FN3lGclZPcDFZcDdISVpmTndRdzEzNHBxbVdnWkE?oc=5",
@@ -532,13 +568,6 @@
    "thema": "Guida autonoma"
   },
   {
-   "titel": "Milano, presentato il progetto di guida autonoma di Fnm",
-   "quelle": "LaPresse",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0lxcjNGR1hyeDltR1JPZjVKYVNQaVJQaWJ5d0pZT0lLOHBSdjJvdlpwRjBMenRjYmR3RHF5TkQwdS1ONzVrcTdKa0ZORFgxOWJYd2IzYW9IdkdGbnQ1VFJ3S2VKbnRJbExTd084LWRLZWhrQklaTjBsYWVveEs1b1pjdnJmRjREcWZQNXFWaVBqX1JuaVpiRVZ0ck0?oc=5",
-   "datum": "2026-12-14T18:05:51+00:00",
-   "thema": "Guida autonoma"
-  },
-  {
    "titel": "Al G20 il premier olandese chiede a Trump di cancellare la legge sui chip: «Spinge l’innovazione in Cina",
    "quelle": "Notizie Geopolitiche",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUXZKQ2htQ3BTaUg1OVNNZXozaXM4RG1XRVVqcl9EYmt1eXNNTnJOWEF6c0xYeUFsbVZ4TmppSVIyQmZSMVc1Vnoxc1NHZ1BZSjhpTkVFckNFSnJLMFVPdG5vbzcxN1plaGJVQm5vVnM2OHh5Q2dCMzhEYkNpdGgxbVlSdkE5TjRCNUpLNndGZVpiRDZkSERXSFo2QjNHUUdEcXhHYWRFeWVuRHQyY1ZXSnN2bDI0MUVtcjBpaVZ2SDZoVzJ0SmdYcWs5VnlvZDl6bnRfdw?oc=5",
@@ -546,10 +575,10 @@
    "thema": "Commercio"
   },
   {
-   "titel": "Lucente (Regione Lombardia): \"Sperimentazione guida autonoma proietta verso futuro\"",
-   "quelle": "Quotidiano di Bari",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVm42NHpWdHJrcGpSTXAtQjI0NE5jcnNaQjBuQzNlNHFlX2FISWtqM3lwM3FDY0h1dlBzZ0NkUml2TXZnM1JnamFZZ2FlcS1XVGZxVGZjeVprLWtyMFJVWGRfaVdESDQ0M0NSenh1V1lGc25qT1hLMHV5aGx2WFJZMmtiVDJlaW1QblhadzdMVFF1dFhxdTktV3ZacFBwNTV4dGJOeTdYQW9wZXc?oc=5",
-   "datum": "2026-12-14T17:58:53+00:00",
+   "titel": "In un impianto di Trenord navetta elettrica a guida autonoma",
+   "quelle": "ANSA",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1ZzQzM2cWx6QU82UUhQS0dzNHlzeV9WYXA0dzlfS0FURy0wTlBWZnpjNUFidk1aLTIzRUJxZ1FQRkNYSUVYLTkzQ25HQTRqVllZOWZXbzd0aDlJV1RfY2E1Yktxb0lwc2ZESmhycTBXdURmaHNKRFpLcl92QTR5Y3hDYUcxbWFRYjU1YUZLWUJXNVNSNGN3MHM0QXdXNEFBZ3MzQ3liMmxuSl96dGVlNjNNaEpsS1ptRTNFeVhjRUU0VzJieUNkZnhjYm1NOFVEcEdFWkUySFpja2lDeHVQcW50SGU4d9IB6wFBVV95cUxOcDZIY043MEROOG0xNFZJbS00dHZpSjBfeDZkd1lHbGVnTWNvWTdfYzZLdFhaMW1OMXJXNklQTy1RRU5ZZjNmN1EybndkOVZjQURHQU14cUw2Z3J5eDJNc2M5cVBEeWVFX1RjU2Y1bGZFQ1ItUERqbi13MW5RMU5LMERuQTUycWFJdjZJSnIwLUtWT3ZkLUl4Rm9ZczR0RlQ2VnE5SVBWYWR0djFqRnJrWmFaOGNIejdaVEFtQ1VBRE0zc2RVemRzbGM5emlJS3NzekhxZTlWY3VwVE4yMW12cG5BX0VKaTFNNmpJ?oc=5",
+   "datum": "2026-12-14T17:57:00+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -609,10 +638,10 @@
    "thema": "Commercio"
   },
   {
-   "titel": "GSE Italia rafforza il management: Carlo Mastrogiacomo alla guida dello sviluppo data center",
-   "quelle": "Askanews",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdUpwOVNtNGZ4U2MxYnM1RXF0NUloMnBnTlNrNWNOc2prdW5Ia1RwM0pQVjZOUE9qb1FTdlhGbl9ZbkRvUlpLblJIaGxpOGMwOC1kZXFwQmlSRFp3RkhsLVFSc29PSmt0aHQ0b3JteUJpcld4eWhlenZWWHpDWUxZUFJOOENWR0tmS3RFc0V2STBYZFNSLVZJSXN0enp6amNCMGNlWTA4SDRaSFVWVFJxcDBiQzdjQzN3OE4yNi1KYU0?oc=5",
-   "datum": "2026-12-14T14:17:15+00:00",
+   "titel": "Data center: Italia rapida nell’allaccio ma l’energia disponibile è il vero nodo",
+   "quelle": "Requadro",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2dSbUhEbDNrVmJXX0F0eG1ySlg3ck11WGlsRmJNMHU3bElNMVFQcEFfWHlhQnNFcUJTVkVtZVVIZy1vVjdkY1JXUFpCb2Q5czBLMTRjYkE0TFJZWWYycmtHRmlpeVRCb2hpTWt5cWZkR20tQi1KcngyWWZQcGNzZVhoOEFBSF9NQ290M0pCbVZMUFNkUVMzcEV4RFFlc1Fk?oc=5",
+   "datum": "2026-12-14T13:52:08+00:00",
    "thema": "Italia"
   },
   {
@@ -888,7 +917,8 @@
    "quelle": "Il Post",
    "link": "https://www.ilpost.it/2026/12/13/consumo-acqua-data-center-ai",
    "datum": "2026-12-13T01:15:00+00:00",
-   "thema": "Data center"
+   "thema": "Data center",
+   "text": "Le grandi aziende di AI pubblicano ancora dati parziali sul consumo d'acqua dei loro data center. Il segretario generale dell'ONU, António Guterres, ha chiesto di misurare e rendere pubblica l'impronta idrica. Secondo il rapporto ambientale di Google, nel 2025 sono stati consumati quasi 40 miliardi di litri d'acqua. Microsoft ha stimato un consumo di 8,2 miliardi di litri."
   },
   {
    "titel": "Caso Nvidia, Alice Huang continuò a lavorare per conto di Megaspeed anche dopo le sue dimissioni",
@@ -1171,6 +1201,13 @@
    "thema": "Guida autonoma"
   },
   {
+   "titel": "Europei divisi su tecnologia guida autonoma Tesla mentre si avvicina voto Ue",
+   "quelle": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvY0xCclR1WXM4UFc2bUI1WFJkR1dwQ005ZU96dFFJU2NrUXNzbkNLUlREOThXNEE4TU1JcHd0bVhXcllod0l0QmZmZi1HQXFuVDdJTjN6R1hmT2oxNnRWY2x5aHFqZnI0NUFLMFcxMHd1em03VHhRNA?oc=5",
+   "datum": "2026-12-11T07:01:00+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
    "titel": "Mitsubishi Electric si rafforza nel Data Center, Francesco Mangano è EMEA Data Center Business Director",
    "quelle": "ChannelCity",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ3pkSXl2V05Sc0FZb0xaRW94Umd4NENPcEFVOGFVdXpiVUFicDRzMFU0NmFTZTlKVDRXTk10V2g5SzUwMGJ4WU1pNFV2SGlkUWxPUHRncERMcEV4UzhhMmdpQjlKTXVoWUlzckltQ2hhVEVLUWxoSl9ZdzhMVF8zaGVjRlNueE45N1hWLTdTN0ttNUYtU3pXLW00TktnYmlzT1RhMlFKUkxDWWl6UTdKV09RZG1FUFRGTVd4eFlBbVN6TDhIQ01Rb0kzbU9uT05HaXNja2hRZXpZZ1ktdFE?oc=5",
@@ -1241,13 +1278,6 @@
    "thema": "Data center"
   },
   {
-   "titel": "Previsioni al 2035 per il mercato delle guide d'onda su silicio su isolante: la domanda di interconnessioni ottiche per data center spinge un CAGR del 18-28%",
-   "quelle": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUVrOFNxbmVUM09mb0h3ZF9vM2M3czdUSEFNMGRpUG1SZ0MxenZpWHFCYThIRHhNTlVkUWo2dS1XRFNxbDdnTVh2VXgzbjlNaE01WTB3WVRNNktWUDl5cGZ5NTRXZXlHeDdZV2JZdGpOa2FpcUN5d1FKb1c1YmZkMTluN0wyU1lyQjdrWjlWNExBOGlrQkx3VkJpczRsdFdmb1V3bmJIV0EtQmExNnZzRzdSTzhUaVlkdWVDU3ZpNDdac3RTRElVNTEybElOQ09CUnU1Qy1EcEJCVjVqU0VqOA?oc=5",
-   "datum": "2026-12-10T18:01:13+00:00",
-   "thema": "Data center"
-  },
-  {
    "titel": "SportMediaset: Ishowspeed fa gol ai robot: \"Siuuuu!\" Video",
    "quelle": "Mediaset Infinity",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcTNRVnRaeDdJLVVnY2VXbkdtRnlKYlg2dkdmNFgzYlllSmFabWVDamMyX2RnQ2gxMldpTXFWNWdnclQ1RG1lQ0JnWUlrY2VtbGNRNW4xUG43LUlabWlhVnJoOFpJb2pFRERWaTdlN1ZXUTBjTW5uR2xZMllicVJoa1l1QTdFbDhEdmZ3cy1zZHY4WVVveGM0QXlDUjlaQV9qWDk4TERhZkhTck0?oc=5",
@@ -1273,6 +1303,13 @@
    "quelle": "MarketScreener Italia",
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXJ3MFRoa3BSUW8yOHI3dGhTVW9hZmpGMzl0SUx6MkthQTBXLVdlZFRMMy1SUWZETTNNVDdoWFlKT3RSNU55MDNCenlHSDRDRWNzQmRTenlRR1dTUGc3clF5TTEzMFdhbjZEc29QalA0OUZRcE1QVVRpTTRYZEdta0pLcmtPazhURktzc0JmbE55c2FuWnYwQ3VZS3VTYnlJWW1sNndrajk0Ukx5eWZ2WUhvRXdZU1hUbzhaNnhEdnYwbGwxWGNkSHJJZUFrZnREZ0NKRmdyOVBFSkI0UDhhUnZaT0s1LUpLTmZV?oc=5",
    "datum": "2026-12-10T15:27:22+00:00",
+   "thema": "Data center"
+  },
+  {
+   "titel": "Data center in Usa, l’inquinamento prodotto per alimentare i server associato a 650 morti premature",
+   "quelle": "RaiNews",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPamsxLWt1Z2V5aWoxaDh0S3VtWWlNcWcwLTk4cTlRWFlMY2ZHR2laV2ExaUlEQXhOWC00dnVtZkdlWnVCbll4ZHpZNWJnRzFzLXVxMF9CRTBkWU5yNXQ1Ry16b3RSVG0zV05aMnExLXM5bVpWU3JQUnVpcXJjdUZYOWJ4ZnlaY1VaY3lMbHJJQ2JmOU82eFhPUUFGU01teXlvZjFUZ29wdHhvcmNQcWlDcVFNbzEyVDFKMmNWWXRXMEZPUDdPamZzLVFFcktkazVqMF9oQ19acEFmNTdLZXpHcFJ5THdpVmdMeGUwVXJXaDRJczFVTk1DdnRhdnFxdDBlbHl6Ymp2TnFBa1ZP0gGSAkFVX3lxTFBQdFpqMzg0RWdzdHdKbV92Tks4cW0tZzhwSW1mWTRxVHBmMjhIUkNRMGdTUXdmOXFPMnpIX2VoZjBhQ3ZZS0RhbW8xYXJNWG13X01IOEE2Uno2b2pfclY2MzJqeVZ2a3g0eEl0VGxPTWNtU1pVVF90ZzlLc3JPbXEwMXB3aE5DTTBEREVzbkJRdzJYbUpXZDJUZ1dmd0JPbkNQOTFxUHdVX3l2eEF4QXFDZTgzQ3NkYVdOeXFqc2J3QmRzYk1BMS0xeDBCWHFmOFFiM3VXSVIzdG40MXFseGZwNm5rWjJWal9LZTFVbjBpaEdDYjNxb1VxZ3ZaZE1KcnpjX0RjNmZkVmVsM2hrRW9JeVE?oc=5",
+   "datum": "2026-12-10T15:24:00+00:00",
    "thema": "Data center"
   },
   {
