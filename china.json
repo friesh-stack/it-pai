@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T10:48:31.268601+00:00",
+ "aktualisiert": "2026-12-18T11:07:31.914744+00:00",
  "meldungen": [
   {
    "titel": "Horizon Robotics presenta il chip Journey 7P per la guida autonoma",
@@ -140,6 +140,16 @@
    "quelle": "Pandaily",
    "link": "https://pandaily.com/action-intelligence-duet-human-robot-shared-deployment-system",
    "datum": "2026-12-16T02:02:15+00:00"
+  },
+  {
+   "titel": "Dottorando cinese sostiene di aver risolto completamente JEPA, un progetto di IA",
+   "text": "Un dottorando dell'Università Zhejiang ha dichiarato in un breve post sui social media di aver risolto completamente JEPA. JEPA sta per Joint Embedding Predictive Architecture, un'architettura di IA che rappresenta un'alternativa ai grandi modelli linguistici ed è pensata per addestrare robot e auto a guida autonoma. Ha annunciato che per l'industria globale dell'IA sta arrivando una nuova era multimodale, cioè un periodo in cui l'IA collegherà tra loro diversi tipi di dati, come testo, immagini e suoni. L'affermazione ha suscitato attenzione e scetticismo in tutto il mondo. Anche lo sviluppatore del metodo, l'informatico Yann LeCun, vincitore del Turing Award, ha reagito. Le informazioni provengono dal dottorando stesso. Il rapporto però non cita una verifica indipendente.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "Chinese student claims to have ‘completely solved’ key physical AI problem",
+   "quelle": "South China Morning Post",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378200/chinese-student-claims-have-completely-solved-key-physical-ai-problem",
+   "datum": "2026-12-15T13:00:10+00:00"
   },
   {
    "titel": "Seres presenta il marchio AIROB, il robot cane sarà svelato il 17 dicembre",
