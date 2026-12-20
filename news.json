@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T11:10:23.530153+00:00",
+ "aktualisiert": "2026-12-20T11:27:26.837075+00:00",
  "meldungen": [
   {
    "titel": "I media internazionali hanno elogiato l'attrattiva degli investimenti nei centri dati per l'intelligenza artificiale nella città di Dong Nai.",
@@ -51,12 +51,27 @@
    "thema": "Data center"
   },
   {
+   "titel": "Il robot Mova aspira e lava i pavimenti: è scontato di oltre 500€",
+   "quelle": "Tom's Hardware",
+   "link": "https://www.tomshw.it/offerte/il-robot-mova-aspira-e-lava-i-pavimenti-e-scontato-di-oltre-500eur",
+   "datum": "2026-12-20T03:00:00+00:00",
+   "thema": "Cura e casa"
+  },
+  {
+   "titel": "USA-Argentina, Prosperity Deal: mega data center a Neuquén",
+   "quelle": "Sbircia la Notizia Magazine",
+   "link": "https://www.sbircialanotizia.it/articoli/2026/12/20/usa-argentina-technology-prosperity-deal-data-center-neuquen-m4q7z/",
+   "datum": "2026-12-20T02:51:00+00:00",
+   "thema": "Commercio",
+   "text": "Stati Uniti e Argentina hanno firmato a Doral il Technology Prosperity Deal, un memorandum non vincolante e senza stanziamenti pubblici. Pampa Energía e Firebird hanno annunciato un campus per l'intelligenza artificiale da 780 MW a Neuquén, nel bacino di Vaca Muerta. Una lettera di EXIM Bank da 3,5 miliardi attende un'istruttoria finale. Il Senato voterà il 22 dicembre sull'accordo ARTI."
+  },
+  {
    "titel": "Tesla Robotaxi, sconfitta in California sulla riservatezza",
    "quelle": "TecnoAndroid",
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Guida autonoma",
-   "text": "La CPUC californiana ha approvato regole che obbligano gli operatori di guida autonoma a pubblicare il perimetro operativo dei propri veicoli, come zone, orari e condizioni meteo. Tesla sosteneva, secondo la propria dichiarazione, che rendere noti questi dati avrebbe favorito i concorrenti. La Commissione ha scelto una via di mezzo: restano riservati gli aspetti tecnici e gli algoritmi."
+   "text": "La CPUC californiana ha approvato il 3 dicembre 2026 regole che obbligano gli operatori a pubblicare il perimetro operativo dei veicoli autonomi. Tesla sosteneva che la diffusione avrebbe esposto segreti commerciali, ma la commissione ha scelto una via di mezzo. Secondo il DMV, a novembre 2026 Tesla Robotaxi LLC può svolgere test solo con un conducente di sicurezza a bordo."
   },
   {
    "titel": "Robot umanoidi negli ospedali di Genova, la tecnologia può aiutare ma non deve sostituire la relazione di cura (R. Bobbio)",
@@ -115,14 +130,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHdrNlR6ZmtXbl9vT2dNSmRfN2dUeXF5b0dENTJqRXR5WkZVSFIyTnREUUV6Q1dxNldrak9HWXRsYncxTzU2RFVoaTRaWm9KTDJxSFlYLXdUVGxZc3d3VTRNZVpZeFNDUjB1TGNsMTdrX3AxUEw0M0oxSVpVTkJzbG9TbEV1MFMwazZfdlJXeFRKUVdXY25aZ3pOTGF4dGNrak9rTzRJckFYcE5k?oc=5",
    "datum": "2026-12-19T18:29:19+00:00",
    "thema": "Data center"
-  },
-  {
-   "titel": "Robotaxi Tesla, due incidenti in 24 ore: motociclisti vittime della guida assistita",
-   "quelle": "autoruote4x4.com",
-   "link": "https://www.autoruote4x4.com/2026/12/20/robotaxi-tesla-due-incidenti-24-ore-motociclisti-vittime-guida-assistita/",
-   "datum": "2026-12-19T18:24:00+00:00",
-   "thema": "Guida autonoma",
-   "text": "Due robotaxi Tesla hanno avuto incidenti in due Stati americani nell'arco di ventiquattro ore, entrambi con motociclisti coinvolti, senza feriti segnalati. A Round Rock, in Texas, un veicolo ha urtato un guardrail. A Miami Beach ha imboccato una zona pedonale, bloccata da un ciclista che ha evitato l'impatto. Tesla non ha rilasciato commenti ufficiali sui due episodi."
   },
   {
    "titel": "ChiVotor: trattore cinese da 340 CV a metanolo e guida autonoma",
@@ -194,7 +201,7 @@
    "link": "https://www.insella.it/news/robotaxi-tesla-2-incidenti-24-ore-tutti-motociclisti-vittime-della-guida-assistita-81611",
    "datum": "2026-12-19T12:00:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Due Cybercab di Tesla, taxi senza conducente, hanno avuto episodi in ventiquattro ore in Texas e a Miami, senza feriti. A Round Rock una vettura vuota ha colpito un guardrail dopo una manovra evasiva, secondo la polizia. A Miami Beach un'altra è entrata nel Beachwalk, zona per pedoni e ciclisti, fermata da un ciclista. Tesla non ha commentato."
+   "text": "Nell'arco di ventiquattr'ore due Cybercab, i robotaxi senza conducente di Tesla, sono finite in incidenti in due Stati americani, senza feriti. A Round Rock, in Texas, una vettura ha urtato un guardrail dopo una manovra evasiva, secondo la polizia locale. A Miami Beach un'altra ha percorso una passeggiata riservata a pedoni e biciclette. Tesla non ha commentato."
   },
   {
    "titel": "\"Dalle trebbiatrici ai super robot per le industrie del mondo\". I primi 130 anni di Campetella",
@@ -209,6 +216,13 @@
    "quelle": "InsideEVs Italia",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wMXVsS1dmY2JiNkkzY1RITVowdFZZc3pQMlViNFJZQ3pMYmx1WnBSYTFWU0lsaVJVVU92ZUdtcWpOcnlFMWlOVVhORlpiTjFTTTltekNTYjk2UnoxT19oNV9CcUh0MHZHUXZ6Qm5pWkpjcy1hN0xnRVB3?oc=5",
    "datum": "2026-12-19T11:21:10+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
+   "titel": "Vuoi un taxi senza volante? Tesla lancia il Cybercab",
+   "quelle": "InsideEVs Italia",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDlkejVidC1CNDRQNDVEMTkzSWRZckF2WF9HWHBFYjNUVW9IbWxqcVBwYkxFREFCZzVIRmJvejJDT182TlF4QVNGWkNLOTBaYnlpTG5GdkdQUERYSHFUaUZFYjhBTE0za3F5N0dFZWQ1N3F2MTdaQVdtTExDdmthMA?oc=5",
+   "datum": "2026-12-19T09:47:17+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -387,6 +401,13 @@
    "thema": "Italia"
   },
   {
+   "titel": "Data center AI, più investimenti sul liquido cooling",
+   "quelle": "CorCom",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPREtjT2djZDJSbDVFeVdNRWhrMC1CLTZfSFk4cUlMZHp6MFBvTWg4b0M5d1JGdVVHdWptd1g2M3p4OTNCOWowSDhuWWJCaVhJaGFqMWVCVFRxS1Y0aEQtZ095Y3IzbW4xSHRMeVMwNGFTMXNtcko1VjZMaEhPQVdhcFlSZFh3eEprWHc2MXYyRjlvaWUxc2FzaFUwVnc2MzRYbWNVal83VFNBMWFwR0tSZ3NDdEY3WXRENERIVGRYZmdsdjhPUlIxR2ZPYTc2ZjRqWGJOM1Vn?oc=5",
+   "datum": "2026-12-18T17:29:05+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Miami Beach, un robotaxi Tesla imbocca il beachwalk: lo ferma un ciclista",
    "quelle": "Italia Report USA",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOY0hUdnU5YWRONm9RT1RfMF9nOUhzLTdjdXk5RmNjOFpLbE5DNWgtMUlHbTAtcjdRU0tUNVVVRkpXa2VldE9WTW94RHNmUHdNU2t3cjhrdnpWZzlmdHB6LWdsUE90c05qM096SlNYSXZfMXFWWGlYXzU2WE5ObVZfcDZjONIBiAFBVV95cUxNWVoxNlZZWkVHYWVUVGZ4Z0pDQnltNm02ZXhCZGxDSEExNjJydnJzYlFoY055UkV4T3dVR1I5amVSZnNLRkN6U3VDMXM3dklxNUZuLW5rT0pMdU1JNUpyamw5N2hRaGF5dU15NmtxRGlfMUJ2R1ExT2NzdUhtWENXc1Z3akFwSEc5?oc=5",
@@ -398,13 +419,6 @@
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0JIdU11OFU2ZUFyQlhDcGRXQno2cEJwbDdVcXEyb2VBNlNVVC11VUowdWZYREczYmlvX2I0WkFZZzNIS21XRjZhMVFCTXVxZlhJZ0ppdlJpd3ZHTG5RbEM5S2hsWERsMmhVZExyOXR3bDdpTmhaa1NDMU96NVhRTEtlaE5YT1F0d2Z3MGdOalVCQVRYQXRnRU1WTEdyMG1FSWcw?oc=5",
    "datum": "2026-12-18T16:59:23+00:00",
-   "thema": "Guida autonoma"
-  },
-  {
-   "titel": "Le telecamere non bastano: Waymo punzecchia la guida autonoma Tesla",
-   "quelle": "InsideEVs Italia",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBncGRBcEVzMEJCOE0tUVo4bl9uY0NXNGlfUEZqUDJ1LTVmcFJYWWMxUW9Hb1BOZm96ZjViS2tPWlpkZXlqQ2ZhZ1ZPWlY1bGpzLTlxamd5dVVKdUVmcHRSQm9iRTgzaHJDdXQzNVlPbUJiMTNlam9fdEh4cw?oc=5",
-   "datum": "2026-12-18T15:06:49+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -434,6 +448,13 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkpoUy1RNTVCYk9LQm94OFhGLVV6YkM5dGFTSFphd2FBUmxtNlRsNjJUY05pRFgxNnBCcGpJQWE5bVFKalBWVzhMbXJ1NU9IamZlU1poLS1iOXhveFR6UXNjeFF3NlZ0R210dUdZT3ZRYjFsa0JENkc4MmZTTE93TXowc1BCRmtLTktNdXJjTEo?oc=5",
    "datum": "2026-12-18T10:09:24+00:00",
    "thema": "Commercio"
+  },
+  {
+   "titel": "Perché Tesla sta salendo a Wall Street oggi? Spingono il target di Seaport e i progressi sulla guida autonoma",
+   "quelle": "Money.it",
+   "link": "https://www.money.it/perche-tesla-sta-salendo-in-borsa-oggi-18-12-2026",
+   "datum": "2026-12-18T09:33:00+00:00",
+   "thema": "Guida autonoma"
   },
   {
    "titel": "Luci e ombre dei data center nello spazio: il tempo che resta alla società",
@@ -474,24 +495,18 @@
    "text": "Telecom Italia TIM e la Banca europea per gli investimenti hanno annunciato un finanziamento da 500 milioni di euro. Le risorse sosterranno l'espansione della rete 5G, con l'obiettivo di coprire il 95% della popolazione italiana, e il potenziamento di quattro data center tra Torino e Milano. Il progetto risponde, secondo l'azienda, alla domanda di servizi cloud e intelligenza artificiale."
   },
   {
-   "titel": "Un data center galleggiante alimentato dall’eolico offshore in Norvegia – Le foto",
-   "quelle": "LaPresse",
-   "link": "https://www.msn.com/it-it/money/generale/un-data-center-galleggiante-alimentato-dall-eolico-offshore-in-norvegia-le-foto/ar-AA2jSkxK",
-   "datum": "2026-12-18T07:02:16+00:00",
-   "thema": "Data center"
-  },
-  {
    "titel": "D’Urso (Tu@Saronno): “Non sono contrario ai data center, ma serve una riflessione sul loro futuro”",
    "quelle": "VareseNews",
    "link": "https://www.varesenews.it/2026/12/durso-tusaronno-non-sono-contrario-ai-data-center-ma-serve-una-riflessione-sul-loro-futuro/2774122/",
    "datum": "2026-12-18T06:56:00+00:00",
-   "thema": "Data center"
+   "thema": "Data center",
+   "text": "Massimiliano D'Urso, consigliere comunale di Tu@Saronno, afferma di non essere contrario ai data center, ma chiede una pianificazione nazionale. Nel raggio di 10 km da Saronno sono in cantiere decine di progetti, con possibili effetti su rete elettrica, prezzo dell'energia e consumo di suolo. Secondo lui la legge regionale lascia ampio spazio ai proponenti. Ritiene i progetti sovrastimati."
   },
   {
    "titel": "Incidente confermato in Texas per Tesla Cybercab",
    "quelle": "Punto Informatico",
-   "link": "https://www.msn.com/it-it/motori/generale/incidente-confermato-in-texas-per-tesla-cybercab/ar-AA2jS7nA",
-   "datum": "2026-12-18T06:31:16+00:00",
+   "link": "https://www.punto-informatico.it/incidente-confermato-texas-tesla-cybercab/",
+   "datum": "2026-12-18T06:31:00+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -537,7 +552,7 @@
    "link": "https://www.ilrestodelcarlino.it/modena/cronaca/robot-chirurgico-intervento-senza-cicatrici-285893d2",
    "datum": "2026-12-18T04:10:00+00:00",
    "thema": "Italia",
-   "text": "All'ospedale di Baggiovara, a Modena, il 9 dicembre è stato eseguito il primo intervento documentato in Italia che unisce la lobectomia tiroidea e la paratiroidectomia con il robot Da Vinci Single Port. Con una sola incisione di circa tre centimetri sotto l'ascella, la procedura è durata meno di due ore senza complicazioni e senza cicatrici sul collo."
+   "text": "All'ospedale di Baggiovara, il 9 dicembre, è stato eseguito il primo intervento documentato in Italia che combina lobectomia tiroidea e paratiroidectomia con il robot Da Vinci Single Port. Con una sola incisione di circa tre centimetri sotto l'ascella, l'operazione, durata meno di due ore, non ha lasciato cicatrici sul collo. Il direttore generale Luca Baldino parla di un passo avanti."
   },
   {
    "titel": "Data center, il vantaggio dell’Italia nella corsa europea ai capitali",
@@ -584,13 +599,6 @@
    "datum": "2026-12-18T01:33:00+00:00",
    "thema": "Cura e casa",
    "text": "Dreame ha confermato di non partecipare più al CES 2027 di Las Vegas, secondo quanto riferito dall'organizzazione della fiera. Mentre circolano segnalazioni su fornitori non pagati e capitale congelato, l'azienda sostiene che la scelta è legata ai piani annuali di prodotto e marketing. Dreame dice che si concentrerà su smart home, outdoor, mobilità intelligente e AI incarnata."
-  },
-  {
-   "titel": "Chip verso la Cina, lobbisti e interrogatori al Senato: cosa emerge dall’inchiesta del New York Times sulla strategia politica di Nvidia",
-   "quelle": "Benzinga Italia",
-   "link": "https://it.benzinga.com/news/usa/stocks/nvidia-lobbying-washington-controllichip-lutnick-huang/",
-   "datum": "2026-12-18T01:02:00+00:00",
-   "thema": "Commercio"
   },
   {
    "titel": "Robotica avanzata: accordo Cim-ChinaEU tra Italia e Cina",
@@ -923,6 +931,13 @@
    "text": "Secondo un'inchiesta della Cbs News, un dispaccio diplomatico segnala una rete che porta chip Nvidia avanzati in Cina, per almeno 1,2 miliardi di dollari negli ultimi 18 mesi. I diplomatici stimano un valore potenzialmente più alto. Il segretario al Commercio Howard Lutnick, che afferma di aver rafforzato i controlli, sarà ascoltato al Senato. Nvidia e Megaspeed respingono le accuse."
   },
   {
+   "titel": "Patch management e AI: come ridurre la finestra di esposizione",
+   "quelle": "ZeroUno",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3FUeU9NUUdORHdtWVNHRGJpZDFrRXNxTGlFNzFsRS1fRUltSXl5aDFjNklYU2p1S2wwOFNWR29fWlc5eEg5cGVJb0VpMklfMEVwT054Y3AzUEc3aW9GM01MdjVnVlFNVC1uSnJLWFVoS1VxZ040bGdoY3JXRERFZ2hHN3ZpVkotaHZ5SGVXSS01OWhNSnB2NnBxOG5MYXEwWng3R0dB?oc=5",
+   "datum": "2026-12-16T21:11:37+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Autostrade dello Stato punta su droni, IA e cane robot per infrastrutture più sicure · Video",
    "quelle": "Quotidiano Nazionale",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1VIcGNmc1BGVy1zMDQwZG1vN2FkRGNDTEV5eEZXMTlTQzUzM2M5X094MjFuZFVRN2dMeXlpcENfX1VMMkYwWml4emNUcWV5NHVsZUQ4S2xXWUdGQVpCX3lVU0l2dkZhTGtkLTBpSmdCOXczQm12U2VZRmFnYm8xMDVnMmZxY3hkaWYxQ29GUnBoQ1NidGVGWHkydWM4Rm11OHJRVzdZcFNUUDNjaWpvdTgyQm9tbWlPVkRscGlhMVBoQnc?oc=5",
@@ -979,17 +994,17 @@
    "thema": "Data center"
   },
   {
-   "titel": "Fnm, parte a gennaio 2027 la sperimentazione della navetta a guida autonoma a Milano Fiorenza",
-   "quelle": "Quotidiano di Bari",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlE1Z2xrMVFEQm15RXM5ejNOaHo4OUtwUy1HY2k4V0pJTVZ3Wnl6NmVQdGhGRXhGUkV6ekU5NlVUb0lFQW5LRTd5V1ZkMWVHOXpYY0Yzc3RZZGFadkViWkIyZHowTlJqeVppZDN0bFJMMjRTQW9LSmFZa3RkOXRwTXRVb01lUlRoaE9nclhIWGxSVFQtM0FmWDdTY2hWWjJRS3c2T2FtQ0x0WW5lbmN2Z0FwM0h6cjRETVhlT2JR?oc=5",
-   "datum": "2026-12-16T15:29:52+00:00",
-   "thema": "Guida autonoma"
-  },
-  {
    "titel": "Guida autonoma, Ivan Capelli è scettico: “Mi fido ancora delle mie mani”",
    "quelle": "Motorionline.com",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVVQUXh3bWZZVjNhdDFLTi1uRTRPSDNabzZfbFNSYnFfRW1sbDRuVGZNOXRRZXBCcFdERFBrRnViTklpVGtLeUhBVWFTSmxNWkZGVWlCbG9uRVpfTS1ZMldCdkJaSlJkSFFTWHBsSG1FZ0JUZTJRSzBvYWYwVDJwRk9ZMnFVZWdHZV9QWDdrZVlELWNlNE10MXlSTzFtZlU?oc=5",
    "datum": "2026-12-16T14:19:15+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
+   "titel": "Fnm, parte a gennaio 2027 la sperimentazione della navetta a guida autonoma a Milano Fiorenza",
+   "quelle": "Adnkronos",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVEd3Y0pXcUN3VjNva0VXc3Z3VU1CVjZwU0w1cXhRemM3YU5rX29FaXVabnJjemxpeUU0RWN2SmEwQ2Y5cUxvbnREbDFpaDdENTRDN3pibm9EUWZOLVNLM3hjM0UwZHhhV0FjTEh1ZlpDRHFTYThlOXpRR19sWlZ4MkN0SkM4am9CNWJPaDlKelZUQWV3VkZBUEhZRGstRDV3U25PV3FUMERwNGtDdU4tVVpNOGNRMnZGYzNuQXRrc1dWY0dXWVloYmZRYkhJUWpXbnZBLVlxUkxJcGFLZ0hDX3ROLXg?oc=5",
+   "datum": "2026-12-16T14:16:00+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -1012,13 +1027,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zN29EMjMteEtMX2wtTXNCYVJWMFJDUzQwQjlkZjFudWZ3V2piVDJBbjZyQVRIbThnbHQ3NDVxc1loQ2JwTHZnQ2pCeWpvV0tmb3lySEJPWk8xS3drR0lZWA?oc=5",
    "datum": "2026-12-16T13:10:22+00:00",
    "thema": "Commercio"
-  },
-  {
-   "titel": "NVIDIA interessata a realizzare un grande data center in Albania. Rama: «Un’opportunità strategica per il Paese»",
-   "quelle": "RTSH - Radio Televizioni Shqiptar",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZFFhQ2tSV2RGUUI0emRJR1JmVEVzOGppZmlfTFk1eUVSQkw0dC1oMTVPT29vREQ0S3Q4S1p2MXF6NFhPbE9ZRDcyaFJUS05weTdfRFBRVWgtQU95VVVOV095WE1pRi1fZTg2OGxrMndBcGlNQUNXcDB6REV1UkFnQy1oN0Z6LTZxdGhXXzdRa0Fra3l6WVN0NFhVVkUySVBCQm5UNXJmeFpIY29BZUg4eFdpOGpDbzllRlRhTk5aNTBDY1J0NGxMTmQyRQ?oc=5",
-   "datum": "2026-12-16T13:07:13+00:00",
-   "thema": "Data center"
   },
   {
    "titel": "I chip AI di Nvidia restano fermi in Cina nonostante il via libera USA",
@@ -1298,6 +1306,13 @@
    "thema": "Commercio"
   },
   {
+   "titel": "Data center, l'Università di Bari lancia il primo osservatorio internazionale sui contenziosi",
+   "quelle": "Il Sole 24 ORE",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONXduTksxSzlYZkhJSlNJRjdjSENPa3dDYlcySHY4MEh6YjJmYU5CWFhXNWpCNE5XVnRfVTY1blRzREk5SFhMdWZkREN4bTZBa1JfZlNEazZtdzVrV3FvekIyclNSNUxiLTV1T0RFZThIOGc2YUlLMG0xX3JhY1lvY2czWlk5TzM1dE5kT0dlLVAzRV9pR0lvbkdockdRLXhEOTFpNXZBM2k1emJjOXNFb2c5czJycURQM0hPUFBB?oc=5",
+   "datum": "2026-12-15T14:52:26+00:00",
+   "thema": "Data center"
+  },
+  {
    "titel": "Abb investe in Italia: 110 milioni di dollari per data center ed elettrificazione industriale",
    "quelle": "Milano Finanza",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYTZpY1dhREhpR1p5WXNqSndPaVctbDVUajRLVGxkZV9Ya1hReHhUZnNDcWZBeWJ6Rm1fNnFPVE1tTUlUQ0lGMEhFdWJiZlZMUzVTNHpkXzN3SWNTWV9yc0pLSVh4aXo0c0Q4MnQ4bzdyNTNfR3dkWEFjVEttZVp2cjV4RFh2eS1XTWN6U0ZZRURnWTRaSUdpbjMzVXhyM2N4LTFIa3BkRVFWd09iT2FPUG1uUjZDTFI1VmYtTm1RVjRsZ2Y0Mlo3THprd3h6VG0zeUVDakZNZGlXYm1BR0E?oc=5",
@@ -1404,13 +1419,6 @@
    "datum": "2026-12-15T07:21:00+00:00",
    "thema": "Italia",
    "text": "Secondo un rapporto dell'Agenzia internazionale dell'energia, entro il 2035 la domanda globale di addetti legati all'elettricità crescerà di 7,4 milioni, fino a 9,2 milioni con nuove politiche. La spinta arriva da data center, intelligenza artificiale e maggiore richiesta di energia. Nel 2025 l'occupazione legata all'elettricità è cresciuta di quasi il 6%. Due terzi delle aziende energetiche dichiarano di usare l'IA."
-  },
-  {
-   "titel": "Quanto consuma l’AI? I dati su acqua ed elettricità di OpenAI",
-   "quelle": "ZeroUno",
-   "link": "https://www.zerounoweb.it/data-center/quanto-consuma-lai-i-dati-su-acqua-ed-elettricita-di-openai/",
-   "datum": "2026-12-15T06:47:00+00:00",
-   "thema": "Data center"
   },
   {
    "titel": "Tesla ottiene il via libera dei Paesi UE alla guida assistita in tutti i 27 Stati membri",
