@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-20T10:58:04.770358+00:00",
+ "aktualisiert": "2026-12-20T11:10:23.530153+00:00",
  "meldungen": [
   {
    "titel": "I media internazionali hanno elogiato l'attrattiva degli investimenti nei centri dati per l'intelligenza artificiale nella città di Dong Nai.",
@@ -56,7 +56,7 @@
    "link": "https://www.tecnoandroid.it/news/tesla-robotaxi-sconfitta-in-california-sulla-riservatezza-2032264/",
    "datum": "2026-12-20T02:21:00+00:00",
    "thema": "Guida autonoma",
-   "text": "La California Public Utilities Commission ha approvato regole che obbligano gli operatori di guida autonoma a pubblicare le condizioni operative dei veicoli, come zone, orari, tipi di strada, meteo e velocità. Ogni modifica andrà comunicata al DMV entro un giorno lavorativo. Tesla sosteneva che questi dati avrebbero svelato informazioni strategiche ai concorrenti."
+   "text": "La CPUC californiana ha approvato regole che obbligano gli operatori di guida autonoma a pubblicare il perimetro operativo dei propri veicoli, come zone, orari e condizioni meteo. Tesla sosteneva, secondo la propria dichiarazione, che rendere noti questi dati avrebbe favorito i concorrenti. La Commissione ha scelto una via di mezzo: restano riservati gli aspetti tecnici e gli algoritmi."
   },
   {
    "titel": "Robot umanoidi negli ospedali di Genova, la tecnologia può aiutare ma non deve sostituire la relazione di cura (R. Bobbio)",
@@ -115,6 +115,14 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHdrNlR6ZmtXbl9vT2dNSmRfN2dUeXF5b0dENTJqRXR5WkZVSFIyTnREUUV6Q1dxNldrak9HWXRsYncxTzU2RFVoaTRaWm9KTDJxSFlYLXdUVGxZc3d3VTRNZVpZeFNDUjB1TGNsMTdrX3AxUEw0M0oxSVpVTkJzbG9TbEV1MFMwazZfdlJXeFRKUVdXY25aZ3pOTGF4dGNrak9rTzRJckFYcE5k?oc=5",
    "datum": "2026-12-19T18:29:19+00:00",
    "thema": "Data center"
+  },
+  {
+   "titel": "Robotaxi Tesla, due incidenti in 24 ore: motociclisti vittime della guida assistita",
+   "quelle": "autoruote4x4.com",
+   "link": "https://www.autoruote4x4.com/2026/12/20/robotaxi-tesla-due-incidenti-24-ore-motociclisti-vittime-guida-assistita/",
+   "datum": "2026-12-19T18:24:00+00:00",
+   "thema": "Guida autonoma",
+   "text": "Due robotaxi Tesla hanno avuto incidenti in due Stati americani nell'arco di ventiquattro ore, entrambi con motociclisti coinvolti, senza feriti segnalati. A Round Rock, in Texas, un veicolo ha urtato un guardrail. A Miami Beach ha imboccato una zona pedonale, bloccata da un ciclista che ha evitato l'impatto. Tesla non ha rilasciato commenti ufficiali sui due episodi."
   },
   {
    "titel": "ChiVotor: trattore cinese da 340 CV a metanolo e guida autonoma",
@@ -186,7 +194,7 @@
    "link": "https://www.insella.it/news/robotaxi-tesla-2-incidenti-24-ore-tutti-motociclisti-vittime-della-guida-assistita-81611",
    "datum": "2026-12-19T12:00:00+00:00",
    "thema": "Guida autonoma",
-   "text": "Due Cybercab, i robotaxi senza conducente di Tesla, sono finite in incidenti in due Stati nel giro di ventiquattr'ore, senza feriti. A Round Rock, in Texas, una vettura ha colpito un guardrail dopo una manovra evasiva, secondo i primi accertamenti della polizia. A Miami Beach un'altra è entrata nel Beachwalk, riservato a pedoni e ciclisti. Tesla non ha commentato."
+   "text": "Due Cybercab di Tesla, taxi senza conducente, hanno avuto episodi in ventiquattro ore in Texas e a Miami, senza feriti. A Round Rock una vettura vuota ha colpito un guardrail dopo una manovra evasiva, secondo la polizia. A Miami Beach un'altra è entrata nel Beachwalk, zona per pedoni e ciclisti, fermata da un ciclista. Tesla non ha commentato."
   },
   {
    "titel": "\"Dalle trebbiatrici ai super robot per le industrie del mondo\". I primi 130 anni di Campetella",
@@ -201,13 +209,6 @@
    "quelle": "InsideEVs Italia",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wMXVsS1dmY2JiNkkzY1RITVowdFZZc3pQMlViNFJZQ3pMYmx1WnBSYTFWU0lsaVJVVU92ZUdtcWpOcnlFMWlOVVhORlpiTjFTTTltekNTYjk2UnoxT19oNV9CcUh0MHZHUXZ6Qm5pWkpjcy1hN0xnRVB3?oc=5",
    "datum": "2026-12-19T11:21:10+00:00",
-   "thema": "Guida autonoma"
-  },
-  {
-   "titel": "Vuoi un taxi senza volante? Tesla lancia il Cybercab",
-   "quelle": "InsideEVs Italia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSDlkejVidC1CNDRQNDVEMTkzSWRZckF2WF9HWHBFYjNUVW9IbWxqcVBwYkxFREFCZzVIRmJvejJDT182TlF4QVNGWkNLOTBaYnlpTG5GdkdQUERYSHFUaUZFYjhBTE0za3F5N0dFZWQ1N3F2MTdaQVdtTExDdmthMA?oc=5",
-   "datum": "2026-12-19T09:47:17+00:00",
    "thema": "Guida autonoma"
   },
   {
@@ -400,6 +401,13 @@
    "thema": "Guida autonoma"
   },
   {
+   "titel": "Le telecamere non bastano: Waymo punzecchia la guida autonoma Tesla",
+   "quelle": "InsideEVs Italia",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBncGRBcEVzMEJCOE0tUVo4bl9uY0NXNGlfUEZqUDJ1LTVmcFJYWWMxUW9Hb1BOZm96ZjViS2tPWlpkZXlqQ2ZhZ1ZPWlY1bGpzLTlxamd5dVVKdUVmcHRSQm9iRTgzaHJDdXQzNVlPbUJiMTNlam9fdEh4cw?oc=5",
+   "datum": "2026-12-18T15:06:49+00:00",
+   "thema": "Guida autonoma"
+  },
+  {
    "titel": "Sono stato in Cina e ho visto come usano i robot umanoidi",
    "quelle": "InsideEVs Italia",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxVkJNWm9keEpCeWZscFhTcWkwZFFDaFlOY1dZbW9iZ2hSZkJxSXpSUkh3ZnlCdHV0WnFNOGpVVW13NGNpb0VGNzFLcjFMbnB6WWpKbkc1MlMyZ0VlVUYtcG1Kc1UzR1V4S0RQUWk4dmJyMlRhN0VpT0Vn?oc=5",
@@ -426,13 +434,6 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZkpoUy1RNTVCYk9LQm94OFhGLVV6YkM5dGFTSFphd2FBUmxtNlRsNjJUY05pRFgxNnBCcGpJQWE5bVFKalBWVzhMbXJ1NU9IamZlU1poLS1iOXhveFR6UXNjeFF3NlZ0R210dUdZT3ZRYjFsa0JENkc4MmZTTE93TXowc1BCRmtLTktNdXJjTEo?oc=5",
    "datum": "2026-12-18T10:09:24+00:00",
    "thema": "Commercio"
-  },
-  {
-   "titel": "Perché Tesla sta salendo a Wall Street oggi? Spingono il target di Seaport e i progressi sulla guida autonoma",
-   "quelle": "Money.it",
-   "link": "https://www.money.it/perche-tesla-sta-salendo-in-borsa-oggi-18-12-2026",
-   "datum": "2026-12-18T09:33:00+00:00",
-   "thema": "Guida autonoma"
   },
   {
    "titel": "Luci e ombre dei data center nello spazio: il tempo che resta alla società",
@@ -536,7 +537,7 @@
    "link": "https://www.ilrestodelcarlino.it/modena/cronaca/robot-chirurgico-intervento-senza-cicatrici-285893d2",
    "datum": "2026-12-18T04:10:00+00:00",
    "thema": "Italia",
-   "text": "A Baggiovara, Modena, il 9 dicembre è stato eseguito il primo intervento documentato in Italia che unisce lobectomia tiroidea e paratiroidectomia con il robot Da Vinci Single Port. Con una sola incisione di circa tre centimetri sotto l'ascella, l'operazione è durata meno di due ore senza lasciare cicatrici sul collo. L'intervento si è concluso senza complicazioni."
+   "text": "All'ospedale di Baggiovara, a Modena, il 9 dicembre è stato eseguito il primo intervento documentato in Italia che unisce la lobectomia tiroidea e la paratiroidectomia con il robot Da Vinci Single Port. Con una sola incisione di circa tre centimetri sotto l'ascella, la procedura è durata meno di due ore senza complicazioni e senza cicatrici sul collo."
   },
   {
    "titel": "Data center, il vantaggio dell’Italia nella corsa europea ai capitali",
@@ -922,13 +923,6 @@
    "text": "Secondo un'inchiesta della Cbs News, un dispaccio diplomatico segnala una rete che porta chip Nvidia avanzati in Cina, per almeno 1,2 miliardi di dollari negli ultimi 18 mesi. I diplomatici stimano un valore potenzialmente più alto. Il segretario al Commercio Howard Lutnick, che afferma di aver rafforzato i controlli, sarà ascoltato al Senato. Nvidia e Megaspeed respingono le accuse."
   },
   {
-   "titel": "Patch management e AI: come ridurre la finestra di esposizione",
-   "quelle": "ZeroUno",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV3FUeU9NUUdORHdtWVNHRGJpZDFrRXNxTGlFNzFsRS1fRUltSXl5aDFjNklYU2p1S2wwOFNWR29fWlc5eEg5cGVJb0VpMklfMEVwT054Y3AzUEc3aW9GM01MdjVnVlFNVC1uSnJLWFVoS1VxZ040bGdoY3JXRERFZ2hHN3ZpVkotaHZ5SGVXSS01OWhNSnB2NnBxOG5MYXEwWng3R0dB?oc=5",
-   "datum": "2026-12-16T21:11:37+00:00",
-   "thema": "Data center"
-  },
-  {
    "titel": "Autostrade dello Stato punta su droni, IA e cane robot per infrastrutture più sicure · Video",
    "quelle": "Quotidiano Nazionale",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPT1VIcGNmc1BGVy1zMDQwZG1vN2FkRGNDTEV5eEZXMTlTQzUzM2M5X094MjFuZFVRN2dMeXlpcENfX1VMMkYwWml4emNUcWV5NHVsZUQ4S2xXWUdGQVpCX3lVU0l2dkZhTGtkLTBpSmdCOXczQm12U2VZRmFnYm8xMDVnMmZxY3hkaWYxQ29GUnBoQ1NidGVGWHkydWM4Rm11OHJRVzdZcFNUUDNjaWpvdTgyQm9tbWlPVkRscGlhMVBoQnc?oc=5",
@@ -941,6 +935,13 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSmVySUZuN2YzanZCR25scTZUeTlKVThpak5MZ2V3bXRUUEFIN1U4cHhXYWNvQ0pRYzNSUDlKVVA5YmFzcXc3cEpjdVRsMmRySDZQQjVRRV9MbEE2QnlLUUtHS3N2RDk5VjdCVzJMY0hpdXV3eGp1ek5Cb012SEhLa0lUSmpvT183dU1MMXBjNHVoLUNjUG85MURR?oc=5",
    "datum": "2026-12-16T19:23:00+00:00",
    "thema": "Robot"
+  },
+  {
+   "titel": "Colossus 2, l’inquinamento del data center AI visto dallo spazio",
+   "quelle": "TecnoAndroid",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcmNKeVp1bENSSDRmc2RZc3FsXzk5R0RyLXN4Ni1HRFU4VWkyQ2F6UkVXSE1wamg5c2YyV0IwS0Rya3pKOU5KX1g1NzA5UVFHLVVlR1BsdEdQVkd4MGVZbC00TTB3enQ4RjZqWDVfUFYwWE15YjhFbTV4TWFmR1VVOW5qdGJWWVJVemF1VjUtVmlRMXh5Z1NXcmFPbXJ6bkprS3JKRTlyYw?oc=5",
+   "datum": "2026-12-16T17:50:00+00:00",
+   "thema": "Data center"
   },
   {
    "titel": "Navetta elettrica a guida autonoma, tra pochissimo la sperimentazione nell'impianto Trenord di Milano",
@@ -1466,13 +1467,6 @@
    "thema": "Data center"
   },
   {
-   "titel": "Febbre da Data Center",
-   "quelle": "RSI",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlFyb3RaSDZoMXBnMUJ6VnJ5Ty0xR2ZockRJSHkxY0dLQXVGV0NNZzg3TEE5NGFiSlp1ZGlBbldtTUtGMVdpUUY3dFdaNjBUWVVoNlpDTmJnX3hlY1FDbnd3ckFTU0pyYUNTZVdvWE44YklXQjVPMWQ5cnBtdjZsc2Q1RDl4VW5wUW5uZmNPNA?oc=5",
-   "datum": "2026-12-14T20:49:36+00:00",
-   "thema": "Data center"
-  },
-  {
    "titel": "Foto: In un impianto di Trenord navetta elettrica a guida autonoma",
    "quelle": "Bresciaoggi",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMk9BVEZHQ1JYZl84bk1RMFR5VTd3R0tJSkJVQWFzaWhxT1ZocHdscHR6TW14SVRBclU0Q3M4WjdwMU5WRlhNck9qR3RnUXhzTmduMXQ5RGQyYk4wTHpVNmE0ZFRkcEFkVmVuX0JWMDZGUkhZeEFxSmlQQm8wNnBwTWRleHhKNG1NdmtRdnJ5T1NkdHl5TGZYQlp6OEE4TldodTFsSFBZd1lZZk40NlV1QlJB?oc=5",
@@ -1604,6 +1598,13 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMzdOV19DODlmNWpyNEhmb1VZVXFDUlN0c29rTVE2QVU3VEJLVlZnLXVhb004UDFnQng0WFpYYTMtb1RGekY1ZjRlNE1iMU5mdEQwTTh2UkVfTFd3UzlxMlB3cU5PY2RnRUMtVWhJbUM0cGNzdmZ5Q2lrbXdENmFlTzh1b3hwLV9IQUgzWmhoa1VmcmJOMDh1YkZIaDJVOEpXWldlVVUtUDRuNXRrY0FEY1oxVXE1Y1l5akY2SWhDSHBBOG93TEJDdg?oc=5",
    "datum": "2026-12-14T12:50:00+00:00",
    "thema": "Italia"
+  },
+  {
+   "titel": "I data center di Elon Musk fanno troppo rumore: SpaceX costruirà un muro alto 20 metri",
+   "quelle": "Forbes Italia",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSlllNTVaWlIwTG45RUxPNW80NDRSdks1ODFHZ05IYm1zXzlLYTNRWjI0T0ZzNjBmTmZpbWdpbjhJRGdYd2lVZGxBQTdrS1R3TDBFbUp6MXpxbXFxSFJBMFdyNlpSR0dENUhtVUdYN1NfdUNrZFNaTnlWV0VXU0xXa1Zkaw?oc=5",
+   "datum": "2026-12-14T12:41:28+00:00",
+   "thema": "Data center"
   },
   {
    "titel": "Robotica e Physical Ai, accordo Cim-ChinaEU per sviluppare in Italia la nuova generazione di robot",
