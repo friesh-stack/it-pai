@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T11:50:11.614944+00:00",
+ "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
  "meldungen": [
   {
    "titel": "Il robot Unitree G1-D carica e scarica pezzi in una fabbrica di componenti auto",
@@ -120,6 +120,16 @@
    "quelle": "Leiphone",
    "link": "https://www.leiphone.com/category/transportation/ZJBwdrMhikG8GhUm.html",
    "datum": "2026-12-22T08:34:00+00:00"
+  },
+  {
+   "titel": "Tavola rotonda: i grandi produttori di modelli linguistici entrano nell'IA incarnata",
+   "text": "Durante una tavola rotonda, rappresentanti di diverse aziende di robotica e IA hanno discusso di come i grandi fornitori di modelli linguistici stiano entrando nell'IA incarnata (l'IA che opera in un corpo robotico). Secondo i partecipanti, questi operatori apportano soprattutto la comprensione del linguaggio, la pianificazione dei compiti e le conoscenze, ma non costruiscono corpi robotici. Vengono citati i modelli Astra, Faber e Skydive, che dovrebbero generare direttamente i movimenti da un modello. Un rappresentante di X Square Robot riferisce che la sua azienda utilizza già su larga scala compiti di smistamento nella logistica. Un altro partecipante stima che possano servire ancora due o tre anni prima che i compiti fisici vengano risolti in modo affidabile. Le opinioni sulla concorrenza divergono.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+   "datum": "2026-12-22T08:14:00+00:00"
   },
   {
    "titel": "XPENG apre al pubblico il suo servizio di robotaxi a Guangzhou",
