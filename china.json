@@ -1,6 +1,36 @@
 {
- "aktualisiert": "2026-12-23T11:54:34.409331+00:00",
+ "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
  "meldungen": [
+  {
+   "titel": "Moonshot AI forma un team per l'IA incorporata e testa bracci robotici",
+   "text": "Secondo LatePost, l'azienda cinese di intelligenza artificiale Moonshot AI, dietro al chatbot Kimi, ha costituito un team di ricerca sull'IA incorporata. Con questo termine si intendono sistemi di IA che operano all'interno di un corpo robotico. Il nucleo del team conta circa 10 persone, molte delle quali provengono da un gruppo che lavorava su modelli di testo, immagini e audio. L'azienda ha acquistato bracci robotici, una stampante 3D e un proprio laboratorio di prova. Lì verifica se un modello linguistico generale può controllare bracci robotici, per esempio per scrivere o spostare oggetti. I dati di addestramento dovrebbero provenire da simulazioni al computer e da registrazioni di robot reali. Un nuovo ricercatore aveva in precedenza lavorato a programmi di controllo per mani robotiche abili. Secondo una precedente segnalazione della rivista Caijing, l'azienda cerca in silenzio specialisti con esperienza su robot reali.",
+   "art": "KI und Chips",
+   "bild": "labor",
+   "original": "消息称月之暗面 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/100.htm",
+   "datum": "2026-12-24T10:25:42+00:00"
+  },
+  {
+   "titel": "GAIR 2026: tavola rotonda su modelli del mondo per robot, dati e costi di calcolo",
+   "text": "Alla nona conferenza GAIR, il 19 dicembre 2026, si è parlato di modelli del mondo per l'IA incorporata, cioè robot dotati di un corpo. Un modello del mondo prevede come cambia un ambiente. A moderare la discussione è stato un docente dell'Università Tsinghua, mentre cinque ospiti provenivano da università di Hong Kong, Shenzhen, Guangzhou e Nanchino. Il punto controverso era se un Robot Use Agent, cioè un sistema che controlla i robot, abbia bisogno di modelli propri. Un partecipante paragona i token, le unità di calcolo dei modelli linguistici, all'elettricità, che andrebbe risparmiata. Consiglia di comprimere i compiti in piccoli modelli di alcune centinaia di megabyte. Un altro ritiene importanti le simulazioni per generare dati destinati ai robot. La guida autonoma, ha osservato, non supera un ostacolo da oltre dieci anni, e probabilmente lo stesso vale per i modelli linguistici.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026",
+   "quelle": "Leiphone",
+   "link": "https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html",
+   "datum": "2026-12-24T06:15:00+00:00"
+  },
+  {
+   "titel": "Motion Brain pubblica il modello di IA MotionBrain 1.0 per robot",
+   "text": "La società Motion Brain, con sede a Shanghai, ha pubblicato il 23 dicembre MotionBrain 1.0, un'intelligenza artificiale per robot dotati di corpo. Secondo l'azienda, l'architettura è unificata, invece di essere organizzata su più livelli. Sono disponibili due versioni. La versione ibrida controlla i movimenti direttamente sul dispositivo e, quando serve, richiede indicazioni a un grande modello online (cloud). La versione Edge funziona interamente sul robot e può essere usata senza connessione di rete. In un test con nove compiti, secondo l'azienda la versione ibrida ha utilizzato in media 223 token cloud per esecuzione. Un modello grande collegato direttamente ne ha richiesti 24.726. Secondo un rapporto, il tempo di reazione del controllo locale era compreso tra 4,0 e 6,5 millisecondi. Secondo alcune segnalazioni, il tasso di successo era del 100 per cento.",
+   "art": "KI und Chips",
+   "bild": "rechenzentrum",
+   "original": "Motion Brain Releases MotionBrain 1.0 Embodied Model With Unified Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/motion-brain-motionbrain-1-0-unified-architecture-embodied-model",
+   "datum": "2026-12-24T02:30:09+00:00"
+  },
   {
    "titel": "Il robot Unitree G1-D carica e scarica pezzi in una fabbrica di componenti auto",
    "text": "Il produttore Unitree ha impiegato il suo robot a due bracci G1-D in una fabbrica di componenti per auto. Lì aiuta a caricare e scaricare vari pezzi in lavorazione. Un programma stabilisce le fasi di lavoro, mentre un modello di intelligenza artificiale proprietario si occupa di afferrare e allineare. Una pinza verifica tramite misurazioni se un pezzo tiene saldamente, altrimenti il robot riprova la presa. Per passare a nuovi pezzi dovrebbero bastare pochi dati aggiuntivi. Ogni braccio ha sette assi articolati. Colonna e busto consentono, in verticale, un'area di lavoro da 0 a 2 metri. A seconda del componente ci sono pinze a due dita oppure una mano abile. Secondo l'azienda, precisione, velocità e durata soddisfano in gran parte i requisiti nei test pilota.",
