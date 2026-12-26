@@ -1,6 +1,56 @@
 {
- "aktualisiert": "2026-12-24T11:56:59.521525+00:00",
+ "aktualisiert": "2026-12-26T11:16:24.712158+00:00",
  "meldungen": [
+  {
+   "titel": "ACE Robotics presenta tre robot con due cervelli",
+   "text": "ACE Robotics, azienda di Shanghai, il 25 dicembre ha presentato tre robot: XiaoMan, XiaoXin e XiaoTu. Tutti e tre usano due livelli di controllo. Un modello generale interpreta i compiti e pianifica le azioni. Un secondo modello, chiamato Kairos 3.2, rileva l'ambiente e controlla direttamente i movimenti del dispositivo. Secondo China Youth Daily, il collegamento con Huawei Cloud è stato completato. XiaoMan è pensato per i piccoli negozi. Secondo C114, ACE Robotics sta lavorando con un operatore per impiegare diverse migliaia di robot. XiaoXin dovrebbe occuparsi della biancheria degli hotel, perché circa l'80 per cento della richiesta si concentra di notte. XiaoTu è un quadrupede pensato per le pattuglie e la cura delle città. Secondo C114, è già stato impiegato a Shanghai e a Tianjin.",
+   "art": "KI und Chips",
+   "bild": "laden",
+   "original": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+   "datum": "2026-12-26T07:11:27+00:00"
+  },
+  {
+   "titel": "Cina: oltre il 90 per cento delle spedizioni mondiali di robot umanoidi nel 2026",
+   "text": "Secondo un rapporto di un istituto di ricerca cinese, nel 2026 la Cina ha raggiunto un nuovo record nella produzione di robot umanoidi. La sua quota sulle spedizioni globali supera il 90 per cento. Nel primo semestre sono stati realizzati oltre 400 modelli di robot umanoidi completi, con una produzione superiore a 40.000 unità. Per l'intero anno si prevede una produzione di oltre 100.000 unità. Componenti chiave come servomotori, riduttori di precisione e sensori vengono sempre più prodotti all'interno del paese. Nei primi nove mesi sono stati esportati quasi 17.000 robot intelligenti, per un valore di 1,417 miliardi di yuan. Gli esperti prevedono che la produzione di massa abbasserà ulteriormente i costi a partire dal 2027. Industria e logistica di magazzino potrebbero essere i primi settori a generare profitti. Un boom dell'uso commerciale è atteso dopo il 2030.",
+   "art": "Humanoide",
+   "bild": "halle",
+   "original": "2026 年我国人形机器人出货量占全球九成以上，产量再创新高",
+   "quelle": "IT之家",
+   "link": "https://www.ithome.com/1/047/869.htm",
+   "datum": "2026-12-26T06:02:19+00:00"
+  },
+  {
+   "titel": "Geely mostra ricarica robotizzata e agenti IA alla CES 2027",
+   "text": "Il costruttore cinese di automobili Geely annuncia che alla CES 2027 di Las Vegas presenterà un sistema di ricarica robotizzato. Secondo l'azienda, Geely mostrerà inoltre la sua piattaforma Super EVA, un agente IA (software per attività automatizzate) destinato al settore automobilistico. Sono previsti anche nuovi sistemi di propulsione elettrica e la tecnologia delle batterie Golden Brick. In esposizione ci saranno veicoli dei marchi Zeekr e Galaxy, tra cui i SUV Zeekr 9X e 8X, il monovolume elettrico Zeekr 009 e il modello Galaxy Battleship 700. La fiera di gennaio segna la quarta partecipazione consecutiva di Geely alla CES. Il costruttore mette sempre più in mostra tecnologie dei propri marchi auto, dalla propulsione e dalla batteria fino all'IA a bordo. I dati provengono da Geely e descrivono una presentazione in fiera, non un lancio sul mercato.",
+   "art": "Industrie",
+   "bild": "autowerk",
+   "original": "Geely to showcase robotic EV charging and AI agents at CES 2027",
+   "quelle": "TechNode",
+   "link": "https://technode.com/2026/12/26/geely-to-showcase-robotic-ev-charging-and-ai-agents-at-ces-2027/",
+   "datum": "2026-12-25T16:05:53+00:00"
+  },
+  {
+   "titel": "Light Origins presenta LightManip-0: un modello per molti tipi di robot",
+   "text": "L'azienda Light Origins ha presentato LightManip-0 il 24 dicembre. Il modello dovrebbe controllare robot costruiti in modi diversi e, secondo l'azienda, può fare a meno di un addestramento specifico per ogni singolo compito. Inoltre sviluppatori e ricercatori possono usare una versione di prova pubblica dell'interfaccia di programmazione. Il modello elabora in sequenza istruzione, immagine della telecamera e piano, poi si alternano nuove immagini e passi di movimento. Un modulo di traduzione converte i movimenti in numeri e di nuovo in comandi per il robot. Secondo l'azienda, una versione ha raggiunto in media il 43,8 per cento di successo in sei compiti, in tre modelli digitali di robot con due braccia. Il miglior valore di confronto era del 19,9 per cento. In una simulazione interna dell'azienda, il tasso di successo è salito dal 50,9 per cento del metodo migliore finora al 67,1 per cento, grazie all'apprendimento per tentativi e ricompensa.",
+   "art": "KI und Chips",
+   "bild": "werkbank",
+   "original": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+   "datum": "2026-12-25T06:54:11+00:00"
+  },
+  {
+   "titel": "Phancy rende open source il modello di pianificazione Phai-E1 per robot",
+   "text": "Phancy, in precedenza 4Paradigm, ha pubblicato il modello di pianificazione Phai-E1 e lo ha rilasciato come modello open source. Ha 4 miliardi di parametri ed è pensato per funzionare in locale sui dispositivi, senza connessione di rete. Secondo la scheda del modello, si basa su Qwen3.5-4B Instruct. Secondo l'azienda, è stato addestrato con oltre 100.000 sequenze reali di movimenti di robot e con dati di simulazione. Il modello pianifica i compiti, li scompone in sottofasi e trasmette i comandi ad altri programmi, come pianificatori di movimento o modelli per immagini, linguaggio e azioni. Non controlla direttamente i motori. Se l'esecuzione segnala un errore, adatta il piano. Insieme al modello aperto Pi0.5, secondo l'azienda il tasso di successo in quattro sottotest di LIBERO è salito da 0,53 a 0,75, senza che Pi0.5 fosse riaddestrato. Phancy raccomanda, con robot reali, controlli umani e misure di sicurezza.",
+   "art": "KI und Chips",
+   "bild": "netz",
+   "original": "Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning",
+   "quelle": "Pandaily",
+   "link": "https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source",
+   "datum": "2026-12-25T06:54:08+00:00"
+  },
   {
    "titel": "Moonshot AI forma un team per l'IA incorporata e testa bracci robotici",
    "text": "Secondo LatePost, l'azienda cinese di intelligenza artificiale Moonshot AI, dietro al chatbot Kimi, ha costituito un team di ricerca sull'IA incorporata. Con questo termine si intendono sistemi di IA che operano all'interno di un corpo robotico. Il nucleo del team conta circa 10 persone, molte delle quali provengono da un gruppo che lavorava su modelli di testo, immagini e audio. L'azienda ha acquistato bracci robotici, una stampante 3D e un proprio laboratorio di prova. Lì verifica se un modello linguistico generale può controllare bracci robotici, per esempio per scrivere o spostare oggetti. I dati di addestramento dovrebbero provenire da simulazioni al computer e da registrazioni di robot reali. Un nuovo ricercatore aveva in precedenza lavorato a programmi di controllo per mani robotiche abili. Secondo una precedente segnalazione della rivista Caijing, l'azienda cerca in silenzio specialisti con esperienza su robot reali.",
